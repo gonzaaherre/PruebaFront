@@ -1,0 +1,113 @@
+:root {
+    --header-h: 60px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    background-color: #4E9471;
+    width: 100%;
+    height: var(--header-h);
+    font-size: 12px;
+}
+
+.logo img {
+    height: 36px;
+    width: auto;
+    display: block;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    margin: 0 208px;
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: aliceblue;
+    border: 1px solid aliceblue;
+    padding: 6px;
+    border-radius: 10px;
+
+}
+
+.nav-list li a:hover {
+    background-color: aliceblue;
+    color: #4E9471;
+}
+
+main {
+    margin-top: var(--header-h);
+}
+
+
+
+/* aca va hero section */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 10% 0 10%;
+    gap: 2rem;
+    background-color: #D3E0C5;
+    min-height: 60vh;
+}
+
+.hero-photo {
+    width: 200px;
+    height: 100%
+}
+
+.hero-copy {
+    max-width: 500px;
+    margin-left: 10px
+}
+
+.hero-copy h1 {
+    font-size: 2.5rem;
+    margin: 8px 10px 8px 0px;
+}
+
+.hero-copy p {
+    font-size: 1.2rem;
+    margin: 8px 10px 8px 0px;
+}
+
+.hero-copy a {
+    text-decoration: none;
+    color: #4E9471;
+    border: 1px solid #4E9471;
+    padding: 6px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.hero-copy a:hover {
+    background-color: #4E9471;
+    color: #D3E0C5;
+}
+
+.hero-photo {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    /* opcional: esquinas suaves */
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header id="inicio">
+        <nav class="nav" aria-label="Principal">
+            <a class="logo" href="#inicio">
+                <img src="img/logo.svg" alt="Logo de Gonzalo Herrera">
+            </a>
+            <ul class="nav-list">
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p>Hola</p>
+                <h1 id="hero-title"> Soy Gonzalo Herrera</h1>
+                <p>Desarrollador web</p>
+                <a class="btn" href="#projects">Ver proyectos</a>
+                <a href="https://www.linkedin.com/in/gonzalo-herrera-a095a926b/" target="_blank">Linkedin</a>
+            </div>
+            <img src="img/fotoperfil.webp" alt="Foto de Gonzalo Herrera" class="hero-photo" />
+        </section>
+        <section class="about" id="about">
+            <div class="about-me">
+                <p>Soy un desarrollador web. Actualmente trabajo como backend en Argency y estoy expandiendo mis
+                    habilidades en frontend.
+                </p>
+            </div>
+            <div class="about-skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>React</li>
+                </ul>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <h2>Proyectos</h2>
+            <div class="card">
+                <img src="" alt="foto">
+                <h3>proyecto 1</h3>
+                <p>descripcion</p>
+            </div>
+            <div class="card">
+                <img src="" alt="foto">
+                <h3>proyecto 2</h3>
+                <p>descripcion 2</p>
+            </div>
+            <div class="card">
+                <img src="" alt="foto">
+                <h3>proyecto 3</h3>
+                <p>descripcion 2</p>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contacto</h2>
+            <form action="/procesar-formulario" method="post">
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre"><br><br>
+
+                <label for="email">Correo Electrónico:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="mensaje">mensaje:</label><br>
+                <input type="text" id="mensaje" name="mensaje">
+
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Gonzalo Herrera</p>
+        <p>
+            <a href="https://www.linkedin.com/in/gonzalo-herrera-a095a926b/">Linkedin</a> |
+            <a href="mailto:gonzaaherre@gmail.com">Enviar correo electrónico</a>
+        </p>
+        <ul>
+            <a href="tel:123123123">Llamar al teléfono</a>
+            <li><a href="#">Mapa del sitio</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>

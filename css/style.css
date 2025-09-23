@@ -5,6 +5,7 @@
 body {
     margin: 0;
     font-family: 'Poppins', sans-serif;
+    list-style-type: none;
 }
 
 header {
@@ -110,4 +111,31 @@ main {
     object-fit: cover;
     border-radius: 8px;
     /* opcional: esquinas suaves */
+}
+
+/* aca va el footer */
+footer {
+    background-color: #4E9471;
+    color: aliceblue;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links a {
+    text-decoration: none;
+}
+
+.footer-buton {
+    text-decoration: none;
+    color: aliceblue;
+    border: 1px solid aliceblue;
+    padding: 6px;
+    border-radius: 10px;
 }
